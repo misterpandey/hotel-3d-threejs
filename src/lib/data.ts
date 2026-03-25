@@ -12,9 +12,9 @@ export const brand = {
   name: "Aurelia Grand Hotel",
   tagLine:
     "Where architecture, serenity, and service become one immersive journey.",
-  address: "18 Aurum Bay Drive, Monaco",
-  phone: "+377 555 240 980",
-  email: "concierge@aureliagrand.com",
+  address: "Noida, Uttar Pradesh, India",
+  phone: "+91 7777048666",
+  email: "nk10nikhil@gmail.com",
 };
 
 export const navItems: NavItem[] = [
